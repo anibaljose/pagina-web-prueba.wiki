@@ -4,6 +4,6 @@ Esto es una documentación de prueba para validar conocimientos de GIT/GIT HUB
 
 Estado del Repositorio
 
-`**Git status **`
+`git status`
 
 
